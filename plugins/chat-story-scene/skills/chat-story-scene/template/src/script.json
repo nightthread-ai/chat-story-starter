@@ -1,0 +1,15 @@
+{
+  "contact": "Unknown",
+  "contactSubtitle": "+1 (412) 555-0148",
+  "messages": [
+    { "from": "them", "text": "hey, is this still Sam's number?" },
+    { "from": "me", "text": "yeah? who's this" },
+    { "from": "them", "text": "you changed your lock screen" },
+    { "from": "me", "text": "what" },
+    { "from": "them", "text": "the beach one was nicer" },
+    { "from": "me", "text": "how do you know what my lock screen is" },
+    { "from": "them", "text": "your phone is facing the window" },
+    { "from": "me", "text": "i live on the 9th floor" },
+    { "from": "them", "text": "i know", "pauseBefore": 1.5 }
+  ]
+}

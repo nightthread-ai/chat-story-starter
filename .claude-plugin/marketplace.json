@@ -1,0 +1,12 @@
+{
+  "name": "night-thread",
+  "owner": { "name": "Night Thread" },
+  "description": "Free Claude Code skills from Night Thread for chat-story videos.",
+  "plugins": [
+    {
+      "name": "chat-story-scene",
+      "source": "./plugins/chat-story-scene",
+      "description": "Turn a short chat script into a vertical text-message story clip."
+    }
+  ]
+}
