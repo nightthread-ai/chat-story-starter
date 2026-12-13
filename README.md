@@ -1,6 +1,6 @@
 # chat-story-scene
 
-A free Claude Code skill that turns a short chat script into a vertical text-message story clip: 1080x1920, typing dots, bubbles that pop in, and timing set by how long it takes to read each line.
+A free Claude Code skill that turns a short chat script into a vertical text-message story clip (1080x1920): typing dots, bubbles that pop in, and timing set by how long it takes to read each line.
 
 ![preview](preview.png)
 
@@ -13,9 +13,21 @@ In Claude Code:
 /plugin install chat-story-scene@night-thread
 ```
 
-Then ask Claude something like "make a creepy text story clip about a wrong number". It copies the template, writes `script.json` with you, and shows you how to preview and render.
+You need Node 18 or newer. No account, no signup.
 
-You need Node 18 or newer.
+## Try it
+
+Ask Claude one of these:
+
+- "make a creepy text story clip about a wrong number"
+- "turn this chat into a vertical video: [paste your messages]"
+- "make a 20-second texting story where the last message changes everything"
+
+Claude copies the template, writes `script.json` with you, and shows you how to preview and render.
+
+## What it runs
+
+The skill copies a small project into a folder you choose and runs `npm install` there (Remotion and React from npm). Rendering happens on your computer. The skill sends nothing anywhere else.
 
 ## What you get
 
