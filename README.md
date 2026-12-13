@@ -2,7 +2,7 @@
 
 A free Claude Code skill that turns a short chat script into a vertical text-message story clip (1080x1920): typing dots, bubbles that pop in, and timing set by how long it takes to read each line.
 
-![preview](preview.png)
+![demo](demo.gif)
 
 ## Install
 
@@ -11,6 +11,12 @@ In Claude Code:
 ```
 /plugin marketplace add nightthread-ai/chat-story-starter
 /plugin install chat-story-scene@night-thread
+```
+
+Or with the [skills](https://skills.sh) CLI, for Claude Code and other agents:
+
+```
+npx skills add nightthread-ai/chat-story-starter
 ```
 
 You need Node 18 or newer. No account, no signup.
