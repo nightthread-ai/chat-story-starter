@@ -41,9 +41,10 @@ export const ChatScene: React.FC<{ script: ChatScript }> = ({ script }) => {
       <Header script={script} />
       <AbsoluteFill
         style={{
-          top: 260,
+          // Leave a strip for the counter when the script uses one.
+          top: script.messages.some((m) => m.counter) ? 390 : 260,
           // AbsoluteFill is height 100% by default: without this the list
-          // would hang 260px below the frame and the last bubble gets cut.
+          // would hang below the frame and the last bubble gets cut.
           height: "auto",
           bottom: 0,
           // Room at the bottom: TikTok and Reels put their own caption there.

@@ -86,13 +86,13 @@ export const BigText: React.FC<{ lines: string[]; from: number }> = ({ lines, fr
     <div
       style={{
         position: "absolute",
-        top: 400,
+        top: 390,
         left: 40,
         width: 900,
         textAlign: "center",
         fontFamily: FONT,
         fontWeight: 800,
-        fontSize: 92,
+        fontSize: 88,
         lineHeight: 1.14,
         letterSpacing: -1.5,
         transform: `scale(${scale})`,
