@@ -5,11 +5,19 @@ export type Message = {
   text: string;
   /** Extra silence in seconds before this message starts. */
   pauseBefore?: number;
+  /** One or two big lines shown while this message is on screen. */
+  caption?: string[];
+  /** Small label under the header, e.g. "floor 5". Stays until the next one. */
+  counter?: string;
 };
 
 export type ChatScript = {
   contact: string;
   contactSubtitle?: string;
+  /** Big text over the first seconds. The last line is red. */
+  hook?: string[];
+  /** "road" draws a rainy night road behind the chat. Default: plain. */
+  background?: "plain" | "road";
   messages: Message[];
 };
 
@@ -39,13 +47,14 @@ export const timeScript = (
   script: ChatScript,
   fps: number,
 ): { messages: TimedMessage[]; durationInFrames: number } => {
-  let cursor = 0.4; // seconds of empty chat before the first message
+  // With a hook the first message is on screen from frame 0: no empty chat.
+  let cursor = script.hook ? 0 : 0.4;
   const messages: TimedMessage[] = [];
 
-  for (const message of script.messages) {
+  for (const [index, message] of script.messages.entries()) {
     cursor += message.pauseBefore ?? 0;
     const typingFrom = cursor;
-    if (message.from === "them") {
+    if (message.from === "them" && !(script.hook && index === 0)) {
       cursor += typingSeconds(message.text);
     }
     const showAt = cursor;

@@ -7,6 +7,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { Captions, Counter, NightRoad } from "./Extras";
 import { ChatScript, TimedMessage, timeScript } from "./timing";
 
 const COLORS = {
@@ -21,7 +22,7 @@ const COLORS = {
 const FONT =
   '-apple-system, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 
-const BUBBLE_FONT_SIZE = 46;
+const BUBBLE_FONT_SIZE = 56;
 
 export const ChatScene: React.FC<{ script: ChatScript }> = ({ script }) => {
   const { fps } = useVideoConfig();
@@ -36,6 +37,7 @@ export const ChatScene: React.FC<{ script: ChatScript }> = ({ script }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: COLORS.background, fontFamily: FONT }}>
+      {script.background === "road" ? <NightRoad /> : null}
       <Header script={script} />
       <AbsoluteFill
         style={{
@@ -44,7 +46,8 @@ export const ChatScene: React.FC<{ script: ChatScript }> = ({ script }) => {
           // would hang 260px below the frame and the last bubble gets cut.
           height: "auto",
           bottom: 0,
-          padding: "0 48px 120px",
+          // Room at the bottom: TikTok and Reels put their own caption there.
+          padding: "0 48px 400px",
           display: "flex",
           flexDirection: "column",
           justifyContent: "flex-end",
@@ -55,6 +58,8 @@ export const ChatScene: React.FC<{ script: ChatScript }> = ({ script }) => {
           <Row key={i} message={m} isLastMine={m === lastMine} />
         ))}
       </AbsoluteFill>
+      <Counter messages={messages} />
+      <Captions hook={script.hook} messages={messages} />
     </AbsoluteFill>
   );
 };

@@ -1,6 +1,6 @@
 # chat-story-scene
 
-A free Claude Code skill that turns a short chat script into a vertical text-message story clip (1080x1920): typing dots, bubbles that pop in, and timing set by how long it takes to read each line.
+A free Claude Code skill that turns a short chat script into a vertical text-message story clip (1080x1920): typing dots, bubbles that pop in, big captions, a rainy night road drawn in code, and timing set by how long it takes to read each line.
 
 ![demo](demo.gif)
 
@@ -38,6 +38,7 @@ The skill copies a small project into a folder you choose and runs `npm install`
 ## What you get
 
 - A small video project (`plugins/chat-story-scene/skills/chat-story-scene/template/`) with one scene: header, incoming and outgoing bubbles, typing dots, a "Read" mark.
+- Optional extras, all set in `script.json`: a big hook over the first seconds, captions on key messages, a counter that changes during the story, a night road background.
 - Timing from reading speed: 0.6 s plus 0.06 s per character for each bubble, typing time based on message length, and optional pauses before the key line.
 - Script rules for chat stories: the hook, lowercase texting, one reveal at the end.
 
@@ -45,9 +46,9 @@ Edit `src/script.json` for the story, the top of `src/ChatScene.tsx` for colours
 
 ## Where it comes from
 
-I make Night Thread, a 20-minute mystery series told in text messages, with Claude Code agents doing most of the production. This scene is the simplest piece of that setup. The full Chat Story Kit adds voice notes, phone calls, several chats per episode, camera moves, voices, and agents for script, voices and quality checks.
+I make Night Thread, a 20-minute mystery series told in text messages, with Claude Code agents doing most of the production. This scene is the simplest piece of that setup. The shorts on our TikTok use more scenes (a mirror, a gas station, a map), voices and sound. Those are not in this free version.
 
-Updates and the kit: [x.com/nightthread_ai](https://x.com/nightthread_ai)
+I'm building a paid Chat Story Kit for short stories and full 20-minute episodes. Updates: [x.com/nightthread_ai](https://x.com/nightthread_ai)
 
 ## License
 

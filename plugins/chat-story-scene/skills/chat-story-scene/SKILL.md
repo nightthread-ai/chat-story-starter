@@ -21,20 +21,28 @@ The story lives in `src/script.json`:
 {
   "contact": "Unknown",
   "contactSubtitle": "+1 (412) 555-0148",
+  "hook": ["a wrong number", "knows my phone."],
+  "background": "road",
   "messages": [
-    { "from": "them", "text": "hey, is this still Sam's number?" },
-    { "from": "me", "text": "yeah? who's this" },
-    { "from": "them", "text": "i know", "pauseBefore": 1.5 }
+    { "from": "them", "text": "you changed your lock screen" },
+    { "from": "me", "text": "how do you know that", "counter": "floor 1" },
+    { "from": "them", "text": "your phone is facing the window", "caption": ["it was", "facing the window."] },
+    { "from": "them", "text": "i know", "pauseBefore": 1.5, "counter": "floor 9" }
   ]
 }
 ```
 
 - `from` is `"me"` (blue, right side) or `"them"` (grey, left side, shows typing dots first).
 - `pauseBefore` adds seconds of silence before a message. Use it once or twice per clip, right before the line that should land hardest.
+- `hook` is big text over the first seconds. The last line is red. With a hook, the first message is on screen from the first frame.
+- `background` is `"road"` (rainy night road, drawn in code) or `"plain"`.
+- `caption` shows one or two big lines while a message is on screen. Use it on one or two messages, not on every one.
+- `counter` is a small label that changes during the story: a floor, minutes, people in the chat. It gives viewers something to follow.
+- `hook`, `background`, `caption` and `counter` are optional. Scripts made for version 1 still work.
 - Timing is automatic: each bubble stays on screen for 0.6 s plus 0.06 s per character, so viewers can read it without pausing.
 
 Rules that make a chat story work:
-- The first message is the hook. It should raise a question on its own ("you changed your lock screen").
+- The first message is the hook. It should raise a question on its own ("you changed your lock screen"), and a stranger should get it with the sound off.
 - People text in lowercase, without full stops, one thought per bubble. Split long lines.
 - One reveal per clip, at the end. Stop right after it. Don't explain it.
 - 6 to 12 messages is enough for a 15 to 30 second clip.
@@ -48,7 +56,7 @@ Rules that make a chat story work:
 - `npm run render` saves the clip to `out/chat-scene.mp4`.
 - `npm run check` checks the code for type errors.
 
-Colours, font size and layout are at the top of `src/ChatScene.tsx`. Timing constants are at the top of `src/timing.ts`.
+Colours, font size and layout are at the top of `src/ChatScene.tsx`. The night road, big text and counter are in `src/Extras.tsx`. Timing constants are at the top of `src/timing.ts`.
 
 ## 4. Before posting
 
@@ -57,6 +65,6 @@ Colours, font size and layout are at the top of `src/ChatScene.tsx`. Timing cons
 
 ## About
 
-This is a free sample from Chat Story Kit by Night Thread (x.com/nightthread_ai). The full kit adds voice notes, phone calls, multiple chats per episode, camera moves, voices, and agents for script, voices and quality checks.
+This is a free sample from Chat Story Kit by Night Thread (x.com/nightthread_ai). The paid kit is in the works: short stories and full episodes, with more scenes, voices and agent instructions.
 
 Built with Remotion. Not affiliated with or endorsed by Remotion. Remotion is free for individuals and companies of up to 3 people. Larger companies need a Remotion company license (remotion.pro).

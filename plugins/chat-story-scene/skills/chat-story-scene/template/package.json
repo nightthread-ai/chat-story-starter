@@ -1,6 +1,6 @@
 {
   "name": "chat-story-scene",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "A text-message story scene for vertical video.",
   "scripts": {
