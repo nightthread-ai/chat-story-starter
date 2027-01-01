@@ -65,6 +65,6 @@ Colours, font size and layout are at the top of `src/ChatScene.tsx`. The night r
 
 ## About
 
-This is a free sample from Chat Story Kit by Night Thread (x.com/nightthread_ai). The paid kit is in the works: short stories and full episodes, with more scenes, voices and agent instructions.
+This is a free sample from Chat Story Kit by Night Thread (x.com/nightthread_ai). The paid kit makes whole stories of 15 to 45 seconds, with more scenes, voices and agent instructions: nightthread.gumroad.com/l/chat-story-kit
 
 Built with Remotion. Not affiliated with or endorsed by Remotion. Remotion is free for individuals and companies of up to 3 people. Larger companies need a Remotion company license (remotion.pro).

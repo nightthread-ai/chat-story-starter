@@ -48,7 +48,7 @@ Edit `src/script.json` for the story, the top of `src/ChatScene.tsx` for colours
 
 I make Night Thread, a 20-minute mystery series told in text messages, with Claude Code agents doing most of the production. This scene is the simplest piece of that setup. The shorts on our TikTok use more scenes (a mirror, a gas station, a map), voices and sound. Those are not in this free version.
 
-I'm building a paid Chat Story Kit for short stories and full 20-minute episodes. Updates: [x.com/nightthread_ai](https://x.com/nightthread_ai)
+The paid version is [Chat Story Kit](https://nightthread.gumroad.com/l/chat-story-kit), $29 while it's in beta. It makes whole vertical stories of 15 to 45 seconds: more scenes, group chats, a script check, covers, and voices through your own ElevenLabs account. It doesn't make 20-minute episodes yet. Updates: [x.com/nightthread_ai](https://x.com/nightthread_ai)
 
 ## License
 
