@@ -6,8 +6,6 @@ A free Claude Code skill that turns a short chat script into a vertical text-mes
 
 Made a video already and it looks cheap? [Answer 10 questions](https://nightthread-ai.github.io/chat-story-starter/) to find out why. It's free and runs in your browser.
 
-This repo makes one chat scene. For a whole story, with group chats, more places, a script check and a cover, there's [Chat Story Kit](https://nightthread.gumroad.com/l/chat-story-kit) ($29 in beta, 14-day refund).
-
 ## Install
 
 In Claude Code:

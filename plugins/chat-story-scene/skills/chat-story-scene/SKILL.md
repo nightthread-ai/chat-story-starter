@@ -63,8 +63,6 @@ Colours, font size and layout are at the top of `src/ChatScene.tsx`. The night r
 - Add a "made with AI" label if the platform asks for one and AI wrote or voiced any part.
 - This clip is one scene. A full episode needs more than one scene, plus voices, sound and pacing checks.
 
-## About
+## License
 
-This is a free sample from Chat Story Kit by Night Thread (x.com/nightthread_ai). The paid kit makes whole stories of 15 to 45 seconds, with more scenes, voices and agent instructions: nightthread.gumroad.com/l/chat-story-kit
-
-Built with Remotion. Not affiliated with or endorsed by Remotion. Remotion is free for individuals and companies of up to 3 people. Larger companies need a Remotion company license (remotion.pro).
+MIT. Built with Remotion, which has its own license: free for individuals and companies of up to 3 people. Larger companies need a Remotion company license (remotion.dev/license). Not affiliated with or endorsed by Remotion.

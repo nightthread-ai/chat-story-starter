@@ -1,6 +1,6 @@
 {
   "name": "chat-story-scene",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "A text-message story scene for vertical video.",
   "scripts": {
@@ -10,10 +10,10 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.543",
+    "@remotion/cli": "4.0.553",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.543"
+    "remotion": "4.0.553"
   },
   "devDependencies": {
     "@types/react": "19.3.0",

@@ -1,6 +1,6 @@
 {
   "name": "chat-story-scene",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Turn a short chat script into a vertical text-message story clip (1080x1920) with typing dots and reading-speed timing.",
   "author": { "name": "Night Thread", "url": "https://x.com/nightthread_ai" },
   "license": "MIT",
