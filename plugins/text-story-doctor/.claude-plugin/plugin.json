@@ -7,5 +7,7 @@
   "homepage": "https://github.com/nightthread-ai/chat-story-starter",
   "repository": "https://github.com/nightthread-ai/chat-story-starter",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/nightthread-ai/chat-story-starter/blob/directory/plugins/text-story-doctor/PRIVACY.md",
+  "supportUrl": "https://github.com/nightthread-ai/chat-story-starter/issues",
   "keywords": ["text story", "chat story", "screenwriting", "shorts"]
 }
