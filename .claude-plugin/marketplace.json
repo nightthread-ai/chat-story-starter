@@ -7,6 +7,11 @@
       "name": "chat-story-scene",
       "source": "./plugins/chat-story-scene",
       "description": "Turn a short chat script into a vertical text-message story clip."
+    },
+    {
+      "name": "text-story-doctor",
+      "source": "./plugins/text-story-doctor",
+      "description": "Write, time and check short stories told in text messages."
     }
   ]
 }

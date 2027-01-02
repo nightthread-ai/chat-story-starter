@@ -1,0 +1,11 @@
+{
+  "name": "text-story-doctor",
+  "displayName": "Text Story Doctor",
+  "version": "1.0.0",
+  "description": "Writes and repairs short stories told in text messages, and times every message to find the second where viewers get bored.",
+  "author": { "name": "Night Thread", "url": "https://github.com/nightthread-ai" },
+  "homepage": "https://github.com/nightthread-ai/chat-story-starter",
+  "repository": "https://github.com/nightthread-ai/chat-story-starter",
+  "license": "MIT",
+  "keywords": ["text story", "chat story", "screenwriting", "shorts"]
+}
