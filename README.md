@@ -23,6 +23,12 @@ npx skills add nightthread-ai/chat-story-starter
 
 You need Node 18 or newer. No account, no signup.
 
+There's a second skill in here, [Text Story Doctor](plugins/text-story-doctor). It makes no video. It reads a chat script, times every message and shows you where it gets boring:
+
+```
+/plugin install text-story-doctor@night-thread
+```
+
 ## Try it
 
 Ask Claude one of these:
